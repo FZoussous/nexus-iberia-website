@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Nexus Iberia — accompagnement et orientation académique en Espagne : Selectividad, Grado Superior, grados universitarios, master et logement." />
+  <title>Nexus Iberia — Orientation académique en Espagne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="ambient ambient-c"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a href="#top" class="brand"><img src="assets/nexus-logo-transparent.png" alt="Nexus Iberia logo" /><span>NEXUS IBERIA</span></a>
+      <div class="nav-links">
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#process" data-i18n="navMethod">Méthode</a>
+        <a href="#resources" data-i18n="navInfo">Informations</a>
+      </div>
+      <div class="nav-actions"><button class="lang" id="langBtn" aria-label="Changer de langue">ES</button><a class="btn btn-small" href="#appointment" data-i18n="book">Prendre rendez-vous</a></div>
+      <button class="menu" id="menuBtn" aria-label="Menu">☰</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow">Orientation académique en Espagne</span></div>
+        <h1 data-i18n="heroTitle">Votre projet d’études.<br><em>Notre boussole.</em></h1>
+        <p class="hero-lead" data-i18n="heroLead">Un accompagnement clair, humain et structuré pour transformer vos ambitions en parcours académique concret en Espagne.</p>
+        <div class="hero-actions"><a class="btn" href="#services" data-i18n="discover">Découvrir nos services <span>↗</span></a><a class="text-link" href="#appointment" data-i18n="bookNow">Réserver un rendez-vous <span>→</span></a></div>
+        <div class="trust-row"><div><strong>01</strong><span data-i18n="trust1">Écoute</span></div><div><strong>02</strong><span data-i18n="trust2">Stratégie</span></div><div><strong>03</strong><span data-i18n="trust3">Suivi</span></div></div>
+      </div>
+      <div class="hero-card-wrap">
+        <div class="hero-card tilt">
+          <div class="card-top"><span>NEXUS / 01</span><span>RABAT · ESPAGNE</span></div>
+          <div class="hero-logo"><img src="assets/nexus-logo-transparent.png" alt="Logo Nexus Iberia" /></div>
+          <div class="hero-card-title" data-i18n="cardTitle">Accompagnement<br><span>sur mesure.</span></div>
+          <div class="card-line"></div>
+          <div class="card-meta"><span>SELECTIVIDAD</span><span>GRADO SUPERIOR</span><span>GRADOS</span><span>MASTER</span><span>LOGEMENT</span></div>
+          <div class="floating-chip chip-1" data-i18n="chip1">✓ Dossier</div><div class="floating-chip chip-2" data-i18n="chip2">✦ Admission</div>
+        </div>
+        <div class="orb orb-1"></div><div class="orb orb-2"></div>
+      </div>
+    </section>
+
+    <section class="marquee"><div>SELECTIVIDAD <i>✦</i> GRADO SUPERIOR <i>✦</i> GRADOS UNIVERSITARIOS <i>✦</i> MASTER <i>✦</i> LOGEMENT <i>✦</i> ORIENTATION <i>✦</i> </div></section>
+
+    <section class="section container" id="services">
+      <div class="section-head"><div><span class="kicker">01 / <span data-i18n="expertise">EXPERTISE</span></span><h2 data-i18n="servicesTitle">Un accompagnement<br><em>à chaque étape.</em></h2></div><p data-i18n="servicesLead">Choisissez simplement le service qui correspond à votre projet. Vous pourrez ensuite réserver un rendez-vous avec Nexus Iberia pour en parler avec un conseiller.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-no">01</span><div class="service-icon">↗</div><h3>Selectividad</h3><p data-i18n="selectividadDesc">Orientation, stratégie de candidature et préparation de votre parcours d’accès aux études supérieures.</p><button class="service-link" onclick="selectService('Selectividad')" data-i18n="bookService">Réserver <span>→</span></button></article>
+        <article class="service-card featured"><span class="service-no">02</span><div class="service-icon">◈</div><h3 data-i18n="gradoSuperior">Grado Superior</h3><p data-i18n="gradoSuperiorDesc">Choix de formation professionnelle, établissements, conditions d’admission et accompagnement du dossier.</p><button class="service-link" onclick="selectService('Grado Superior')" data-i18n="bookService">Réserver <span>→</span></button></article>
+        <article class="service-card"><span class="service-no">03</span><div class="service-icon">⌁</div><h3 data-i18n="universityDegrees">Grados universitarios</h3><p data-i18n="universityDegreesDesc">Construction du projet universitaire : filière, ville, université et calendrier des candidatures.</p><button class="service-link" onclick="selectService('Grados universitarios')" data-i18n="bookService">Réserver <span>→</span></button></article>
+        <article class="service-card"><span class="service-no">04</span><div class="service-icon">◇</div><h3>Master</h3><p data-i18n="masterDesc">Analyse du profil, sélection des programmes et préparation des pièces nécessaires à l’admission.</p><button class="service-link" onclick="selectService('Master')" data-i18n="bookService">Réserver <span>→</span></button></article>
+        <article class="service-card"><span class="service-no">05</span><div class="service-icon">⌂</div><h3 data-i18n="housing">Logement</h3><p data-i18n="housingDesc">Accompagnement dans la recherche de logement étudiant et préparation de votre installation en Espagne.</p><button class="service-link" onclick="selectService('Logement')" data-i18n="bookService">Réserver <span>→</span></button></article>
+        <article class="service-card dark"><span class="service-no">06</span><div class="service-icon">+</div><h3 data-i18n="custom">Sur mesure</h3><p data-i18n="customDesc">Besoin spécifique ? Présentez votre situation et nous définirons ensemble le meilleur accompagnement.</p><button class="service-link light" onclick="selectService('Orientation générale')" data-i18n="talkAdvisor">Parler à un conseiller <span>→</span></button></article>
+      </div>
+    </section>
+
+    <section class="section booking-choice" id="booking-choice">
+      <div class="container">
+        <div class="section-head"><div><span class="kicker">02 / <span data-i18n="selection">SÉLECTION</span></span><h2 data-i18n="selectionTitle">Choisissez votre<br><em>service.</em></h2></div><p data-i18n="selectionLead">Aucun paiement n’est demandé ici. Sélectionnez le service qui vous intéresse et passez directement à la prise de rendez-vous.</p></div>
+        <div class="selection-panel"><div class="selection-copy"><span class="selection-badge">NEXUS IBERIA</span><h3 data-i18n="selectionPanelTitle">Votre prochaine étape commence par une conversation.</h3><p data-i18n="selectionPanelText">Le rendez-vous permet à l’équipe de comprendre votre projet, de répondre à vos questions et de vous orienter vers le service adapté.</p></div><div class="selection-actions"><button class="btn" onclick="selectService('Orientation générale')" data-i18n="chooseService">Choisir un service <span>→</span></button><span data-i18n="noPayment">Réservation uniquement · Aucun paiement à cette étape</span></div></div>
+      </div>
+    </section>
+
+    <section class="section process container" id="process">
+      <div class="section-head"><div><span class="kicker">03 / <span data-i18n="method">MÉTHODE</span></span><h2 data-i18n="methodTitle">Simple.<br><em>Structuré. Humain.</em></h2></div><p data-i18n="methodLead">Un parcours pensé pour réduire les démarches inutiles et vous donner une vision claire de la prochaine étape.</p></div>
+      <div class="steps"><div class="step"><span>01</span><h3 data-i18n="step1Title">On vous écoute</h3><p data-i18n="step1Text">Votre niveau, votre objectif, vos contraintes et votre calendrier.</p></div><div class="step"><span>02</span><h3 data-i18n="step2Title">On construit</h3><p data-i18n="step2Text">Une stratégie d’études adaptée à votre profil et à vos priorités.</p></div><div class="step"><span>03</span><h3 data-i18n="step3Title">On accompagne</h3><p data-i18n="step3Text">Vous avancez avec une vision claire des démarches et des prochaines étapes.</p></div></div>
+    </section>
+
+    <section class="section resource-section" id="resources">
+      <div class="container">
+        <div class="section-head"><div><span class="kicker">04 / <span data-i18n="infoSpace">ESPACE INFO</span></span><h2 data-i18n="infoTitle">Les informations<br><em>au même endroit.</em></h2></div><p data-i18n="infoLead">Un espace pour publier les calendriers, annonces, conseils et informations pratiques du bureau — sans remplacer l’accompagnement personnalisé.</p></div>
+        <div class="resource-grid"><article><span data-i18n="infoTag1">CALENDRIER</span><h3 data-i18n="info1Title">Dates importantes</h3><p data-i18n="info1Text">Ajoutez ici les périodes de candidature, résultats et échéances par parcours.</p><button class="outline-btn" onclick="openInfo('calendar')" data-i18n="readMore">Consulter →</button></article><article><span data-i18n="infoTag2">ACTUALITÉS</span><h3 data-i18n="info2Title">Conseils Nexus</h3><p data-i18n="info2Text">Une section éditoriale pour partager les nouveautés académiques et conseils pratiques.</p><button class="outline-btn" onclick="openInfo('news')" data-i18n="readMore">Lire →</button></article><article><span data-i18n="infoTag3">INSTALLATION</span><h3 data-i18n="info3Title">Bien préparer son arrivée</h3><p data-i18n="info3Text">Informations pratiques sur l’installation, le logement et les premières démarches en Espagne.</p><button class="outline-btn" onclick="openInfo('arrival')" data-i18n="readMore">Découvrir →</button></article></div>
+      </div>
+    </section>
+
+    <section class="appointment" id="appointment"><div class="container appointment-inner"><div><span class="kicker">05 / <span data-i18n="appointments">RENDEZ-VOUS</span></span><h2 data-i18n="appointmentTitle">Parlons de votre<br><em>projet.</em></h2><p data-i18n="appointmentLead">Choisissez votre service, votre date et votre heure. La demande de rendez-vous est indépendante du paiement.</p><div class="contact-mini"><span>+212 632-338880</span><span>nexusiberiaedu@gmail.com</span></div></div><form id="appointmentForm" class="appointment-form"><label><span data-i18n="fullName">Nom complet</span><input required name="name" placeholder="Votre nom" data-placeholder="namePlaceholder" /></label><label><span data-i18n="email">Email</span><input required type="email" name="email" placeholder="vous@email.com" data-placeholder="emailPlaceholder" /></label><div class="two"><label><span data-i18n="date">Date</span><input required type="date" name="date" /></label><label><span data-i18n="time">Heure</span><select name="time"><option>10:00</option><option>11:30</option><option>14:00</option><option>15:30</option><option>17:00</option></select></label></div><label><span data-i18n="service">Service</span><select name="service" id="serviceSelect"><option value="Orientation générale" data-i18n="generalOrientation">Orientation générale</option><option value="Selectividad">Selectividad</option><option value="Grado Superior" data-i18n="gradoSuperior">Grado Superior</option><option value="Grados universitarios" data-i18n="universityDegrees">Grados universitarios</option><option value="Master">Master</option><option value="Logement" data-i18n="housing">Logement</option></select></label><label><span data-i18n="message">Message (facultatif)</span><textarea name="message" rows="3" placeholder="Parlez-nous brièvement de votre projet…" data-placeholder="messagePlaceholder"></textarea></label><button class="btn" type="submit" data-i18n="confirmBooking">Demander le rendez-vous <span>→</span></button><small data-i18n="bookingNote">La confirmation finale peut être reliée à votre agenda ou à votre système de réservation.</small></form></div></section>
+
+    <section class="section payment-info"><div class="container"><div class="payment-panel"><div><span class="kicker" data-i18n="paymentKicker">PAIEMENT</span><h2 data-i18n="paymentTitle">Le paiement vient<br><em>au bon moment.</em></h2><p data-i18n="paymentText">Pour le moment, le site ne demande aucun paiement lors de la réservation. Les modalités de paiement seront communiquées par Nexus Iberia après échange et confirmation du service.</p></div><div class="payment-methods"><div>▣<span>Carte</span></div><div>◉<span>Virement</span></div><div>DH<span data-i18n="localCurrency">Dirhams</span></div></div></div></div></section>
+  </main>
+
+  <footer><div class="container footer-grid"><div><div class="brand footer-brand"><img src="assets/nexus-logo-transparent.png" alt="Nexus Iberia logo" /><span>NEXUS IBERIA</span></div><p data-i18n="footerTagline">Accompagnement et orientation académique en Espagne.</p></div><div><strong data-i18n="contact">Contact</strong><a href="tel:+212632338880">+212 632-338880</a><a href="mailto:nexusiberiaedu@gmail.com">nexusiberiaedu@gmail.com</a></div><div><strong data-i18n="address">Adresse</strong><span>2 étage, Appt 5,<br>4 Avenue Bin Al Ouidane,<br>Rabat 10090</span></div><div><strong data-i18n="web">Web</strong><a href="https://www.nexusiberiaedu.com" target="_blank" rel="noopener">nexusiberiaedu.com ↗</a></div></div><div class="container footer-bottom"><span>© 2026 Nexus Iberia</span><span data-i18n="footerServices">Orientation · Selectividad · Grado Superior · Grados · Master · Logement</span></div></footer>
+
+  <div class="modal" id="modal"><div class="modal-box"><button class="close" onclick="closeModal()">×</button><div id="modalContent"></div></div></div>
+  <div class="chat" id="chat"><button class="chat-toggle" id="chatToggle">✦</button><div class="chat-panel"><div class="chat-head"><div><strong>Nexus Assistant</strong><span data-i18n="instantReply">Réponse instantanée</span></div><button onclick="toggleChat()">×</button></div><div class="chat-body" id="chatBody"><div class="bot" data-i18n="chatGreeting">Bonjour 👋 Je peux vous aider à choisir un service, préparer un rendez-vous ou répondre à vos questions sur Nexus Iberia.</div></div><div class="quick"><button onclick="ask('recommend')" data-i18n="chatRecommend">Quel service me convient ?</button><button onclick="ask('documents')" data-i18n="chatDocuments">Documents</button><button onclick="ask('appointment')" data-i18n="chatAppointment">Rendez-vous</button><button onclick="ask('services')" data-i18n="chatServices">Services</button></div><div class="chat-input"><input id="chatInput" placeholder="Écrivez votre question…" data-placeholder="chatPlaceholder" /><button onclick="sendChat()">→</button></div></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
